@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 31f8e68f4e1f6e24db63f61063661d52
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202468
+  packageName: Tanknarok Multiplayer - Photon Fusion
+  packageVersion: 2.0.5
+  assetPath: Assets/Prefabs/LevelObjects/PrickleGrass.prefab
+  uploadId: 739895

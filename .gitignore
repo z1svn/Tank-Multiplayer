@@ -1,0 +1,15 @@
+# --- Unity Temporary & Cache Folders (Heavy/Machine Specific) ---
+Library/
+Temp/
+Logs/
+.utmp/
+build/
+
+# --- IDE & Project Files (Generated automatically by VS Code / Visual Studio) ---
+.vscode/
+*.csproj
+*.slnx
+
+# --- OS Generated Junk ---
+.DS_Store
+mono_crash.*.json

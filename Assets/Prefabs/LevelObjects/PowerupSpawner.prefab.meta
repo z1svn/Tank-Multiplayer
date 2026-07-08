@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 120ffc773e92e4ab2834f0c3007edc5a
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202468
+  packageName: Tanknarok Multiplayer - Photon Fusion
+  packageVersion: 2.0.5
+  assetPath: Assets/Prefabs/LevelObjects/PowerupSpawner.prefab
+  uploadId: 739895

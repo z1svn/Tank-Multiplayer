@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4a7116bbf3efbb642a9729f0221746ce
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202468
+  packageName: Tanknarok Multiplayer - Photon Fusion
+  packageVersion: 2.0.5
+  assetPath: Assets/Materials/FX/mfx_PulsatingRedLaser.mat
+  uploadId: 739895

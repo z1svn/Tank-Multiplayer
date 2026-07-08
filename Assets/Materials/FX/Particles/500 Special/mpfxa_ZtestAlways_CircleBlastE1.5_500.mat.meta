@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ef8564cf46237bc4e8c2eb371125dea3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202468
+  packageName: Tanknarok Multiplayer - Photon Fusion
+  packageVersion: 2.0.5
+  assetPath: Assets/Materials/FX/Particles/500 Special/mpfxa_ZtestAlways_CircleBlastE1.5_500.mat
+  uploadId: 739895

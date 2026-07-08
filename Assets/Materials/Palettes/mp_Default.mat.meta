@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d29633ff94569c14a80caf9ee29aa619
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202468
+  packageName: Tanknarok Multiplayer - Photon Fusion
+  packageVersion: 2.0.5
+  assetPath: Assets/Materials/Palettes/mp_Default.mat
+  uploadId: 739895

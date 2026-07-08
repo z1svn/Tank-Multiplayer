@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 0fea34c6051f8e347b4997546efbf2b9
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202468
+  packageName: Tanknarok Multiplayer - Photon Fusion
+  packageVersion: 2.0.5
+  assetPath: Assets/Prefabs/LevelObjects/LaserTurret.prefab
+  uploadId: 739895
